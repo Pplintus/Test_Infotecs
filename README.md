@@ -78,7 +78,7 @@ make
 
 
 ```bash
-./build/apps/console_app/console_app mylog.txt WARNING
+./build/apps/console_app/console_app mylog.txt Low
 ```
 
 **Допустимые уровни:** `Low`, `Medium`, `High`
