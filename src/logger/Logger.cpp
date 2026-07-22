@@ -36,7 +36,7 @@ bool Logger::log(const std::string& message, LogLvl level) {
     std::ostringstream oss;
     oss << message << '\t' 
         << enumToString(level) << '\t'
-        << asctime(timeinfo) << std::endl;
+        << asctime(timeinfo);
 
     return writeToFile(oss.str());
 }
@@ -50,11 +50,11 @@ bool Logger::isOpen() const {
     return file_.is_open();
 }
 
-bool Logger::writeToFile(const std::string& formatted_line) {
+bool Logger::writeToFile(const std::string& line) {
     if (!file_.is_open()) {
         return false;
     }
-    file_ << formatted_line << '\n';
+    file_ << line;
     file_.flush();
     return true;
 }

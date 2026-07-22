@@ -13,6 +13,7 @@ struct LogTask {
     LogLvl level;
 };
 
+// класс очереди, тк нужно многопоточное приложение
 class TaskQueue {
 public:
     void push(LogTask task) {
@@ -88,7 +89,7 @@ int main(int argc, char* argv[]) {
         while (true) {
             auto task = queue.waitAndPop();
             if (!task) {
-                break; //очередь остановлена и пуста — завершаем поток
+                break; 
             }
             logger.log(task->message, task->level);
         }

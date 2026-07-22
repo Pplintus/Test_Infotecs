@@ -15,7 +15,7 @@ public:
     virtual bool isOpen() const;
 
 protected:
-    // Для наследников (например, LoggerSocket), которым не нужен файл
+    // елси успею, то для будущего LoggerSocket делаем виртуальный метод
     explicit Logger(LogLvl base_level);
 
     virtual bool writeToFile(const std::string& formatted_line);

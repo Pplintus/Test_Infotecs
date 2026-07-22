@@ -4,6 +4,8 @@
 #include <sstream>
 #include <cstdio>
 
+// всякие тесты
+
 std::string readFile(const std::string& path) {
     std::ifstream in(path);
     std::stringstream buffer;
