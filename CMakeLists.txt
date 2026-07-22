@@ -21,5 +21,3 @@ add_subdirectory(apps/console_app)
 if(BUILD_TESTS)
     add_subdirectory(tests)
 endif()
-
-# stats_app пока не подключаем Ч вернЄмс€ к нему, если останетс€ врем€

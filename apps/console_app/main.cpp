@@ -60,9 +60,10 @@ std::optional<LogLvl> parseLevel(const std::string& str) {
     return std::nullopt;
 }
 
+ 
 int main(int argc, char* argv[]) {
     
-    if (argc < 3) {
+    if (argc < 3 ) {
         std::cerr << "Usage: " << argv[0] << " <log_file> <default_level: High|Medium|Low>" << std::endl;
         return 1;
     }

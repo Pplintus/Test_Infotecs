@@ -38,7 +38,7 @@ bool Logger::log(const std::string& message, LogLvl level) {
         << enumToString(level) << '\t'
         << asctime(timeinfo) << std::endl;
 
-    return writeFormatted(oss.str());
+    return writeToFile(oss.str());
 }
 
 void Logger::setDefaultLevel(LogLvl level) {
@@ -50,7 +50,7 @@ bool Logger::isOpen() const {
     return file_.is_open();
 }
 
-bool Logger::writeFormatted(const std::string& formatted_line) {
+bool Logger::writeToFile(const std::string& formatted_line) {
     if (!file_.is_open()) {
         return false;
     }

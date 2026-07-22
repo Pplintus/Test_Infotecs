@@ -18,7 +18,7 @@ protected:
     // Для наследников (например, LoggerSocket), которым не нужен файл
     explicit Logger(LogLvl base_level);
 
-    virtual bool writeFormatted(const std::string& formatted_line);
+    virtual bool writeToFile(const std::string& formatted_line);
 
     LogLvl base_level_;
     std::mutex mutex_;

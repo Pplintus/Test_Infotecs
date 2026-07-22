@@ -1,6 +1,5 @@
 add_library(logger_objects OBJECT
     Logger.cpp
-    LoggerSocket.cpp
 )
 
 target_include_directories(logger_objects
